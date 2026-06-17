@@ -1,0 +1,58 @@
+{
+  "name": "@bitget-onchain-agent/sdk",
+  "version": "1.0.0",
+  "description": "Agent tooling framework for Bitget + on-chain data — built for Bitget AI Hackathon Track 2",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./hooks": {
+      "import": "./dist/hooks/index.mjs",
+      "require": "./dist/hooks/index.js",
+      "types": "./dist/hooks/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "bitget",
+    "onchain",
+    "agent",
+    "sdk",
+    "trading",
+    "infrastructure",
+    "ai",
+    "skill-hub",
+    "mcp",
+    "whale",
+    "funding-rate",
+    "crypto"
+  ],
+  "author": "Bitget OnChain Agent Team",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": true },
+    "react-dom": { "optional": true }
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
